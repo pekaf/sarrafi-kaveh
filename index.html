@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>صرافی کاوه | نرخ لحظه‌ای ارز، طلا و سکه</title>
+<meta name="description" content="صرافی کاوه؛ مرجع نمایش آنلاین و لحظه‌ای نرخ ارز، طلا و مسکوکات با قیمت‌های به‌روز، امکان تبدیل تومان و ریال و محاسبه‌گر سریع.">
+<meta name="theme-color" content="#0A100E" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F7F4EC" media="(prefers-color-scheme: light)">
+<meta property="og:title" content="صرافی کاوه | نرخ لحظه‌ای ارز، طلا و سکه">
+<meta property="og:description" content="آخرین قیمت طلا، سکه و ارز را به‌صورت آنلاین مشاهده کنید.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230E1A16'/%3E%3Cpath d='M16 6l7 5v10l-7 5-7-5V11z' fill='none' stroke='%2333A184' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23E6C667'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/vazirmatn-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">پرش به محتوای اصلی</a>
+
+<!-- ======================= HEADER ======================= -->
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="صرافی کاوه، صفحه اصلی">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 3l6.5 4.6v8.8L12 21l-6.5-4.6V7.6z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="12" r="2.6" fill="var(--gold)"/></svg>
+      </span>
+      <span class="brand-text">
+        <strong>صرافی کاوه</strong>
+        <small>نرخ لحظه‌ای بازار</small>
+      </span>
+    </a>
+
+    <nav class="main-nav" id="mainNav" aria-label="فهرست اصلی">
+      <ul>
+        <li><a href="#top" class="nav-link is-active">صفحه اصلی</a></li>
+        <li><a href="#gold" class="nav-link">طلا</a></li>
+        <li><a href="#coins" class="nav-link">سکه</a></li>
+        <li><a href="#fiat" class="nav-link">ارز</a></li>
+        <li><a href="#calculator" class="nav-link">محاسبه‌گر</a></li>
+      </ul>
+      <div class="nav-drawer-actions">
+        <span class="nav-drawer-label">واحد قیمت</span>
+        <div class="segmented" data-unit-group role="group" aria-label="انتخاب واحد قیمت">
+          <button type="button" class="seg-btn" data-unit="toman" aria-pressed="true">تومان</button>
+          <button type="button" class="seg-btn" data-unit="rial" aria-pressed="false">ریال</button>
+        </div>
+        <span class="nav-drawer-label">پوسته</span>
+        <button type="button" class="btn btn-ghost btn-block" data-theme-toggle aria-label="تغییر حالت تیره و روشن">
+          <span class="icon-sun" aria-hidden="true">☀</span><span class="icon-moon" aria-hidden="true">☾</span>
+          <span data-theme-label>حالت تیره</span>
+        </button>
+      </div>
+    </nav>
+
+    <div class="header-actions">
+      <div class="search-box" role="search">
+        <span class="search-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="16" height="16"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 16l4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </span>
+        <input type="search" id="globalSearch" class="search-input" placeholder="جستجوی ارز، سکه یا طلا…" autocomplete="off" spellcheck="false" aria-label="جستجوی ارز، سکه یا طلا" aria-expanded="false" aria-controls="searchResults" role="combobox">
+        <button type="button" class="search-clear" id="searchClear" aria-label="پاک کردن جستجو" hidden>✕</button>
+        <div class="search-results" id="searchResults" role="listbox" aria-label="نتایج جستجو" hidden></div>
+      </div>
+
+      <div class="segmented segmented-sm" data-unit-group role="group" aria-label="انتخاب واحد قیمت">
+        <button type="button" class="seg-btn" data-unit="toman" aria-pressed="true">تومان</button>
+        <button type="button" class="seg-btn" data-unit="rial" aria-pressed="false">ریال</button>
+      </div>
+
+      <button type="button" class="icon-btn" data-theme-toggle aria-label="تغییر حالت تیره و روشن" title="تغییر پوسته">
+        <span class="icon-sun" aria-hidden="true">☀</span>
+        <span class="icon-moon" aria-hidden="true">☾</span>
+      </button>
+
+      <button type="button" class="icon-btn burger" id="burgerBtn" aria-label="باز کردن فهرست" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="nav-backdrop" id="navBackdrop" hidden></div>
+
+<main id="main">
+
+  <!-- بنر راهنما وقتی فایل‌های سایت بارگذاری نشوند -->
+  <div class="container">
+    <div class="boot-error" id="bootError" hidden>
+      <p class="boot-error-title">فایل‌های سایت بارگذاری نشدند</p>
+      <ul class="boot-error-list">
+        <li>پوشه <code>assets</code> کنار <code>index.html</code> قرار داشته باشد.</li>
+        <li>فایل <code>data/market.js</code> کنار <code>index.html</code> موجود باشد.</li>
+        <li>برای بررسی، این نشانی را باز کنید: <code>assets/css/styles.css</code> — باید متن CSS نمایش داده شود.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ======================= STATUS BAR ======================= -->
+  <div class="status-bar">
+    <div class="container status-inner">
+      <span class="status-pill" id="statusPill" data-state="connecting">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span id="statusText">در حال اتصال به بازار…</span>
+      </span>
+      <span class="status-updated" id="statusUpdated">آخرین بروزرسانی: —</span>
+      <button type="button" class="btn btn-ghost btn-xs" id="refreshBtn" title="بروزرسانی دستی">
+        <span aria-hidden="true">⟳</span> بروزرسانی
+      </button>
+    </div>
+  </div>
+
+  <!-- ======================= HERO ======================= -->
+  <section class="hero" id="top">
+    <div class="container">
+      <h1 class="hero-title">نرخ لحظه‌ای بازار</h1>
+      <p class="hero-sub">آخرین قیمت طلا، سکه و ارز را به‌صورت آنلاین مشاهده کنید.</p>
+      <p class="hero-meta">
+        <span class="hero-chip"><span class="live-dot" aria-hidden="true"></span> داده‌ها مستقیم از منبع بازار</span>
+        <span class="hero-chip" id="heroUpdated">آخرین بروزرسانی: —</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- error banner -->
+  <div class="container">
+    <div class="alert" id="errorAlert" role="status" hidden>
+      <span class="alert-icon" aria-hidden="true">⚠</span>
+      <div class="alert-body">
+        <p class="alert-text" id="errorText">در حال حاضر دریافت قیمت‌ها با مشکل مواجه شده است. اتصال مجدداً بررسی می‌شود.</p>
+        <p class="alert-sub" id="errorSub" hidden></p>
+      </div>
+      <button type="button" class="btn btn-ghost btn-xs" id="errorRetry">تلاش دوباره</button>
+    </div>
+  </div>
+
+  <!-- ======================= 6 MAIN RATES ======================= -->
+  <section class="section section-highlight" aria-labelledby="hlTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title" id="hlTitle">نرخ‌های اصلی</h2>
+        <span class="section-note">شاخص‌ترین نرخ‌های بازار در یک نگاه</span>
+      </div>
+      <div class="highlight-grid" id="highlightGrid" aria-busy="true">
+        <!-- skeletons injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= GOLD ======================= -->
+  <section class="section" id="gold" aria-labelledby="goldTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title" id="goldTitle">طلا</h2>
+        <span class="section-note" id="goldCount"></span>
+      </div>
+      <div class="asset-grid" id="goldGrid" aria-busy="true"></div>
+    </div>
+  </section>
+
+  <!-- ======================= COINS ======================= -->
+  <section class="section" id="coins" aria-labelledby="coinsTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title" id="coinsTitle">مسکوکات</h2>
+        <span class="section-note" id="coinsCount"></span>
+      </div>
+      <div class="toolbar">
+        <div class="search-box search-box-sm">
+          <span class="search-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="15" height="15"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 16l4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </span>
+          <input type="search" class="search-input" data-filter-search="coins" placeholder="جستجوی سکه…" autocomplete="off" aria-label="جستجوی سکه">
+        </div>
+        <label class="select-wrap">
+          <span class="select-label">مرتب‌سازی</span>
+          <select class="select" data-filter-sort="coins" aria-label="مرتب‌سازی سکه‌ها">
+            <option value="default">پیش‌فرض</option>
+            <option value="alpha">الفبایی</option>
+            <option value="price-desc">بیشترین قیمت</option>
+            <option value="price-asc">کمترین قیمت</option>
+            <option value="gain">بیشترین افزایش</option>
+            <option value="lose">بیشترین کاهش</option>
+            <option value="updated">آخرین بروزرسانی</option>
+          </select>
+        </label>
+      </div>
+      <div class="asset-grid asset-grid-coins" id="coinsGrid" aria-busy="true"></div>
+      <p class="empty-state" data-empty="coins" hidden>موردی با این عبارت پیدا نشد.</p>
+    </div>
+  </section>
+
+  <!-- ======================= FIAT ======================= -->
+  <section class="section" id="fiat" aria-labelledby="fiatTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title" id="fiatTitle">نرخ ارز</h2>
+        <span class="section-note" id="fiatCount"></span>
+      </div>
+      <div class="toolbar">
+        <div class="search-box search-box-sm">
+          <span class="search-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="15" height="15"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 16l4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </span>
+          <input type="search" class="search-input" data-filter-search="fiat" placeholder="جستجو: دلار، یورو، پوند، USD، EUR…" autocomplete="off" aria-label="جستجوی ارز">
+        </div>
+        <label class="select-wrap">
+          <span class="select-label">مرتب‌سازی</span>
+          <select class="select" data-filter-sort="fiat" aria-label="مرتب‌سازی ارزها">
+            <option value="default">پیش‌فرض</option>
+            <option value="alpha">الفبایی</option>
+            <option value="price-desc">بیشترین قیمت</option>
+            <option value="price-asc">کمترین قیمت</option>
+            <option value="gain">بیشترین افزایش</option>
+            <option value="lose">بیشترین کاهش</option>
+            <option value="updated">آخرین بروزرسانی</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="table-wrap">
+        <table class="rate-table" id="fiatTable">
+          <caption class="sr-only">جدول نرخ ارزها بر پایه داده‌های لحظه‌ای بازار</caption>
+          <thead>
+            <tr>
+              <th scope="col" class="col-asset" data-sortable="alpha" aria-sort="none"><button type="button" class="th-sort">ارز</button></th>
+              <th scope="col" class="col-price" data-sortable="price-desc" aria-sort="none"><button type="button" class="th-sort">قیمت</button></th>
+              <th scope="col" class="col-change" data-sortable="none"><span>۱ ساعت</span></th>
+              <th scope="col" class="col-change" data-sortable="gain" aria-sort="none"><button type="button" class="th-sort">۲۴ ساعت</button></th>
+              <th scope="col" class="col-change" data-sortable="none"><span>۷ روز</span></th>
+              <th scope="col" class="col-updated"><span>بروزرسانی</span></th>
+            </tr>
+          </thead>
+          <tbody id="fiatBody"></tbody>
+        </table>
+      </div>
+      <p class="empty-state" data-empty="fiat" hidden>موردی با این عبارت پیدا نشد.</p>
+      <div class="table-foot">
+        <span id="fiatFootCount"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= CALCULATOR ======================= -->
+  <section class="section section-calc" id="calculator" aria-labelledby="calcTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title" id="calcTitle">محاسبه‌گر</h2>
+        <span class="section-note">ارزش هر دارایی را بر اساس آخرین نرخ بازار حساب کنید</span>
+      </div>
+
+      <div class="calc-card">
+        <form class="calc-form" id="calcForm" autocomplete="off">
+          <div class="field">
+            <label class="field-label" for="calcAmount">مقدار</label>
+            <input type="text" inputmode="decimal" id="calcAmount" class="input input-lg" value="10" aria-describedby="calcAmountHint">
+            <span class="field-hint" id="calcAmountHint">عدد مورد نظر را وارد کنید (اعداد فارسی هم پذیرفته می‌شود)</span>
+          </div>
+
+          <div class="field">
+            <label class="field-label" for="calcAssetInput">دارایی</label>
+            <div class="combo" id="calcCombo">
+              <div class="combo-control">
+                <input type="text" id="calcAssetInput" class="input" placeholder="جستجوی ارز، سکه یا طلا…" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-controls="calcAssetList" autocomplete="off">
+                <button type="button" class="combo-toggle" id="calcComboToggle" aria-label="نمایش فهرست دارایی‌ها" tabindex="-1">▾</button>
+              </div>
+              <div class="combo-menu" id="calcAssetList" role="listbox" aria-label="فهرست دارایی‌ها" hidden></div>
+            </div>
+            <span class="field-hint" id="calcAssetMeta">نرخ واحد: —</span>
+          </div>
+
+          <div class="field">
+            <span class="field-label">واحد قیمت</span>
+            <div class="segmented segmented-block" data-unit-group role="group" aria-label="انتخاب واحد قیمت محاسبه‌گر">
+              <button type="button" class="seg-btn" data-unit="toman" aria-pressed="true">تومان</button>
+              <button type="button" class="seg-btn" data-unit="rial" aria-pressed="false">ریال</button>
+            </div>
+            <span class="field-hint">واحد انتخابی با انتخاب شما در بالای صفحه هماهنگ است.</span>
+          </div>
+
+          <div class="field field-actions">
+            <button type="button" class="btn btn-ghost" id="calcReset">بازنشانی</button>
+            <button type="button" class="btn btn-ghost" id="calcSwap" title="تبدیل مقدار به واحد مقابل">تبدیل واحد</button>
+          </div>
+        </form>
+
+        <div class="calc-result" aria-live="polite">
+          <p class="calc-result-label">نتیجه محاسبه</p>
+          <p class="calc-result-value" id="calcResult">—</p>
+          <p class="calc-result-unit" id="calcResultUnit">تومان</p>
+          <p class="calc-summary" id="calcSummary"></p>
+          <ul class="calc-breakdown" id="calcBreakdown"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ======================= FOOTER ======================= -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <span aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18"><path d="M12 3l6.5 4.6v8.8L12 21l-6.5-4.6V7.6z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="12" r="2.6" fill="var(--gold)"/></svg>
+        </span>
+        <strong>صرافی کاوه</strong>
+      </div>
+      <p class="footer-tagline">مرجع نمایش آنلاین نرخ ارز، طلا و مسکوکات</p>
+      <p class="footer-note">قیمت‌ها به‌صورت خودکار و مستقیم از منابع بازار دریافت می‌شود. این سایت جنبه اطلاع‌رسانی دارد.</p>
+    </div>
+
+    <nav class="footer-nav" aria-label="فهرست فوتر">
+      <h3>دسترسی سریع</h3>
+      <ul>
+        <li><a href="#top">صفحه اصلی</a></li>
+        <li><a href="#gold">طلا</a></li>
+        <li><a href="#coins">سکه</a></li>
+        <li><a href="#fiat">ارزها</a></li>
+        <li><a href="#calculator">محاسبه‌گر</a></li>
+      </ul>
+    </nav>
+
+    <div class="footer-status">
+      <h3>آخرین بروزرسانی اطلاعات</h3>
+      <p class="footer-updated" id="footerUpdated">—</p>
+      <p class="footer-unit">واحد نمایش قیمت‌ها: <strong data-unit-label>تومان</strong></p>
+      <p class="footer-source">منبع داده: <span>درگاه داده‌های بازار (ArzDigital / Lake API)</span></p>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© <span id="year"></span> صرافی کاوه — تمامی حقوق محفوظ است.</p>
+  </div>
+</footer>
+
+<script>
+/* نگهبان راه‌اندازی: اگر فایل‌های جاوااسکریپت اجرا نشوند (مثلاً پوشه assets
+   کپی نشده باشد) به کاربر توضیح می‌دهد. */
+window.addEventListener('load', function () {
+  setTimeout(function () {
+    if (window.__kavehBooted) return;
+    var box = document.getElementById('bootError');
+    if (box) box.hidden = false;
+  }, 5000);
+});
+</script>
+
+<script src="data/market.js"></script>
+<script src="assets/js/app.bundle.js"></script>
+</body>
+</html>
